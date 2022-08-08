@@ -19,7 +19,7 @@ Tools:
 - create marker collections
 - marker options in the marker panel: Frame, Camera, Name
 
-#Text Manager
+# Text Manager
 
 ## Version 0.1
 - Text browser panel in the Texteditor sidebar
