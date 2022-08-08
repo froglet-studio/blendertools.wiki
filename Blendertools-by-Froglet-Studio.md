@@ -8,9 +8,10 @@ Tools:
 
 ## version 0.2
 - When installing the addon, existing markers are being added to the default collection
-- Adding markers via menu or shortcut now works as excpected
+- Adding markers via menu or shortcut now works as expected
 - register/unregister cleaned up
 - Panels added to Graph, NLA, Sequencer
+- wiki url added
 
 
 ## version 0.1
