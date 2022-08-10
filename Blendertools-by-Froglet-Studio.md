@@ -6,6 +6,14 @@ Tools:
 
 # Marker Manager
 
+## Version 0.3
+- Pinn Collection to object. A New Panel in the object tab and in 3DView allows to select a marker collection per object.
+When you select this object, this marker collection is automatically set. Short: different markers for different objects
+- Panel is now available in all Node Editors and 3DView
+- All Panels are Optional now, Set where you want the Panels to apear in the Addon Preferences (Where you Add/Remove Addons, select Marker Manager)
+
+
+
 ## Version 0.2
 - When installing the addon, existing markers are being added to the default collection
 - Adding markers via menu or shortcut now works as expected
@@ -18,6 +26,7 @@ Tools:
 - Panel for markers and marker collections in Dopesheet and timeline sidebar
 - create marker collections
 - marker options in the marker panel: Frame, Camera, Name
+- Framestep. Jump a certain amount of frames after adding a marker. Allows to quickly add many markers.
 
 # Text Manager
 
