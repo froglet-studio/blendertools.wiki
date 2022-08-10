@@ -12,6 +12,9 @@ When you select this object, this marker collection is automatically set. Short:
 - Panel is now available in all Node Editors and 3DView
 - All Panels are Optional now, Set where you want the Panels to apear in the Addon Preferences (Where you Add/Remove Addons, select Marker Manager)
 
+Bugs fixed:
+- A bug that caused to automatically add a new marker, after clearing a collection
+- A bug that doesn't set highest index of a collection after deleting the last member
 
 
 ## Version 0.2
