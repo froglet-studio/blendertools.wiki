@@ -6,12 +6,6 @@ Tools:
 
 # Marker Manager
 
-## Version 0.4
-- Pinn collection to action. New panel in the action editor. Only when there is an active 
-- Overwrite action collection on object selection - if a collection is pinned to an action and there is also a collection pinned to an object, the objects collection is ignored unless you check the overwrite checkbox in the object's pinn collection panel. 
-- Object's pinn collection panel now only appears, when there is an active object
-- Locking markers in now possible in the markers panels. You can select markers but not add or change markers.
-- Marker details below the markers panel has been removed. You can change every detail directly in the list.
 
 ## Version 0.3
 - Pinn Collection to object. A New Panel in the object tab and in 3DView allows to select a marker collection per object.
