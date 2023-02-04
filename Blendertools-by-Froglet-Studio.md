@@ -8,7 +8,7 @@ Tools:
 # Marker Manager
 ## Version 0.3
 - Save Settings in Sets:
- - start frame, end frame, frame step, current_frame
+ start frame, end frame, frame step, current_frame
  - output, filename, format, image_quality, image_compression, overwrite
  - camera, view_layer
  - resolution_x, resolution_y resolution_percentage"
