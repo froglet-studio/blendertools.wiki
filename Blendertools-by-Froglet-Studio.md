@@ -15,8 +15,9 @@ Tools:
   - renderengine
   - cycles_samples_render_min, cycles_samples_render_max, cycles_samples_viewport_min, cycles_samples_viewport_max
   - evee_samples_render, evee_samples_viewport
+- Assign sets to one of three categories: Edit, Render, Other (individual categories are comming)
 - Add collections and objecs to this sets and save vissibility attributes
-- create complex (and simple) set chains by parenting 
+- Create complex (and simple) set chains by parenting 
 - Quickly acced this sets in the 3D View via a Quick Acced Panel
 
 # Marker Manager
