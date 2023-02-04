@@ -5,7 +5,7 @@ Tools:
 - Marker Manager
 - Text Manager
 
-# Marker Manager
+# Settings Manager
 ## Version 0.3
 - Save Settings in Sets:
   - start frame, end frame, frame step, current_frame
