@@ -1,8 +1,23 @@
 Tools for Blender by Froglet Studio
 
 Tools:
+- Settings Manager
 - Marker Manager
 - Text Manager
+
+# Marker Manager
+## Version 0.3
+- Save Settings in Sets:
+-- start frame, end frame, frame step, current_frame
+-- output, filename, format, image_quality, image_compression, overwrite
+-- camera, view_layer
+-- resolution_x, resolution_y resolution_percentage"
+-- renderengine
+-- cycles_samples_render_min, cycles_samples_render_max, cycles_samples_viewport_min, cycles_samples_viewport_max
+-- evee_samples_render, evee_samples_viewport
+- Add collections and objecs to this sets and save vissibility attributes
+- create complex (and simple) set chains by parenting 
+- Quickly acced this sets in the 3D View via a Quick Acced Panel
 
 # Marker Manager
 
