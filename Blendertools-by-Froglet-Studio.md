@@ -6,7 +6,7 @@ Tools:
 - Text Manager
 
 # Settings Manager
-## Version 0.3
+## Version 0.1
 - Save Settings in Sets:
   - start frame, end frame, frame step, current_frame
   - output, filename, format, image_quality, image_compression, overwrite
