@@ -7,6 +7,7 @@ Tools:
 
 # Settings Manager
 ## Version 0.1
+- Configure in Panel in Properties -> Scene - > Settings Manager 
 - Save Settings in Sets:
   - start frame, end frame, frame step, current_frame
   - output, filename, format, image_quality, image_compression, overwrite
