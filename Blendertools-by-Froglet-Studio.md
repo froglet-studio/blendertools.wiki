@@ -19,7 +19,7 @@ Tools:
 - Assign sets to one of three categories: Edit, Render, Other (individual categories are comming)
 - Add collections and objecs to this sets and save visibility attributes
 - Create complex (and simple) set chains by parenting 
-- Quickly acced this sets in the 3D View via a Quick Acced Panel
+- Quickly acces this sets in the 3D View via a Quick Acced Panel
 
 # Marker Manager
 
