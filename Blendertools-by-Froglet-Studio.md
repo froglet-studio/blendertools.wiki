@@ -1,9 +1,17 @@
 Tools for Blender by Froglet Studio
 
 Tools:
+-Addon Loader
 - Settings Manager
 - Marker Manager
 - Text Manager
+
+
+# Addon Loader
+## Version 0.1
+- Load an external File
+- Install/Reinstall addons from the external file
+- Acces in the Settings -> Addons -> Addon Loader
 
 # Settings Manager
 ## Version 0.1
